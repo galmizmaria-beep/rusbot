@@ -16,7 +16,8 @@ const LotoUI = (() => {
   };
   function t(p,key){return (gameWords[p.language||'ru']||gameWords.ru)[key]||gameWords.ru[key]||key;}
   function screenText(p,key){const value=key==='checkLabel'?p.design.checkLabel:p.screens[key];return Object.values(screenDefaults).some(d=>d[key]===value)?screenDefaults[p.language||'ru'][key]:value;}
-  function migrate(p){if(!p||p.version!==1)return p;const d=p.design,h=p.hero;if(d){d.fontSize??=18;d.titleSize??=47;d.instructionSize??=14;d.chooseSize??=14;d.answerAnimation??='fade';d.animationDuration??=350;d.questionSize??=22;d.answerSize??=22;d.barrelSize??=80;d.tableOpacity??=0;d.questionColor??=d.ink;d.answerColor??=d.ink;d.barrelSkin??='oak';d.barrelImage??='';}p.language??='ru';p.editorLanguage='ru';for(const q of p.questions||[]){q.media??={image:'',audio:''};q.labelMedia??={image:''};q.answerRequired??=true;q.showDetails??=true;q.passage??='';for(const o of q.options||[])o.media??={image:'',audio:''};}const used=new Set();for(const ticket of p.tickets||[])for(let i=0;i<ticket.cells.length;i++){const id=ticket.cells[i];if(!id)continue;if(used.has(id)){const original=p.questions.find(q=>q.id===id);if(original){const copy=Loto.clone(original);copy.id=Loto.uid();copy.options?.forEach(o=>o.id=Loto.uid());p.questions.push(copy);ticket.cells[i]=copy.id;used.add(copy.id);}}else used.add(id);}if(h){h.placement??='both';h.name??='';h.nameSize??=13;h.lineSize??=14;h.lines??={};}return p;}
+  function migrate(p){if(!p||p.version!==1)return p;if(p.rules){p.rules.mode??='free';p.rules.goal??='full';p.rules.ticketSelection??='random';p.rules.unlimitedLives??=false;p.rules.timerSeconds??=0;}
+  const d=p.design,h=p.hero;if(d){d.fontSize??=18;d.titleSize??=47;d.instructionSize??=14;d.chooseSize??=14;d.answerAnimation??='fade';d.animationDuration??=350;d.questionSize??=22;d.answerSize??=22;d.barrelSize??=80;d.tableOpacity??=0;d.questionColor??=d.ink;d.answerColor??=d.ink;d.barrelSkin??='oak';d.barrelImage??='';LotoVisual.ensure(d);}p.language??='ru';p.editorLanguage='ru';for(const q of p.questions||[]){q.media??={image:'',audio:''};q.labelMedia??={image:''};q.answerRequired??=true;q.showDetails??=true;q.passage??='';for(const o of q.options||[])o.media??={image:'',audio:''};}const used=new Set();for(const ticket of p.tickets||[])for(let i=0;i<ticket.cells.length;i++){const id=ticket.cells[i];if(!id)continue;if(used.has(id)){const original=p.questions.find(q=>q.id===id);if(original){const copy=Loto.clone(original);copy.id=Loto.uid();copy.options?.forEach(o=>o.id=Loto.uid());p.questions.push(copy);ticket.cells[i]=copy.id;used.add(copy.id);}}else used.add(id);}if(h){h.placement??='both';h.name??='';h.nameSize??=13;h.lineSize??=14;h.lines??={};}return p;}
   function math(text){const input=String(text??''),re=/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g;let html='',last=0,m;while((m=re.exec(input))){html+=Loto.esc(input.slice(last,m.index)).replace(/\n/g,'<br>');try{if(typeof katex==='undefined')throw Error('KaTeX unavailable');html+=katex.renderToString(m[1]??m[2],{displayMode:!!m[1],throwOnError:true,trust:false,strict:'ignore',maxExpand:1000,maxSize:20,output:'htmlAndMathml'});}catch{html+='<span class="math-error" title="Проверьте LaTeX и скобки">'+Loto.esc(m[0])+'</span>';}last=re.lastIndex;}return html+Loto.esc(input.slice(last)).replace(/\n/g,'<br>');}
   // Reconcile existing nodes: preserve the scene, focused controls and scroll positions.
   function patch(target,html){const template=document.createElement('template');template.innerHTML=html;
@@ -31,5 +32,60 @@ Object.assign(gameWords.kk,{audio:'Аудиотапсырма',passage:'Дайы
 for(const [lang,words] of Object.entries({ru:{noAnswers:'Прослушайте запись. Ответ выбирать не нужно.',listened:'Прослушано',taskComplete:'Задание выполнено'},en:{noAnswers:'Listen to the recording. No answer is required.',listened:'I have listened',taskComplete:'Task completed'},uk:{noAnswers:'Прослухайте запис. Відповідь не потрібна.',listened:'Прослухано',taskComplete:'Завдання виконано'},kk:{noAnswers:'Жазбаны тыңдаңыз. Жауап беру қажет емес.',listened:'Тыңдадым',taskComplete:'Тапсырма орындалды'}}))Object.assign(gameWords[lang],words);
 for(const [lang,taskDetails] of Object.entries({ru:'Задание',en:'Task',uk:'Завдання',kk:'Тапсырма'}))Object.assign(gameWords[lang],{taskDetails});
 for(const [lang,words] of Object.entries({ru:{oral:'Устная работа',oralHint:'Прочитайте материал и выполните задание устно.',completed:'Выполнено',highlight:'Маркер',previous:'Назад',next:'Далее'},en:{oral:'Oral practice',oralHint:'Read the material and practise aloud.',completed:'Done',highlight:'Highlight',previous:'Previous',next:'Next'},uk:{oral:'Усна робота',oralHint:'Прочитайте матеріал і виконайте завдання усно.',completed:'Виконано',highlight:'Маркер',previous:'Назад',next:'Далі'},kk:{oral:'Ауызша жұмыс',oralHint:'Материалды оқып, тапсырманы ауызша орындаңыз.',completed:'Орындалды',highlight:'Маркер',previous:'Артқа',next:'Келесі'}}))Object.assign(gameWords[lang],words);
+// New optional game modes; the original free-selection labels remain unchanged.
+const modeLabels={
+ru:['Выберите конкретные билеты','Проверьте количество выбранных билетов.','Классическое лото','Командное лото','Команда','Ход команды','Победитель','Ничья','Нет победителя','Вытяните бочонок','Вытянуть бочонок','Найдите клетку, заданию которой соответствует бочонок.','Найдите выпавший бочонок','Клетка','Это другой бочонок. Найдите соответствующую клетку.','Неверно. Ход переходит следующей команде.','Время вышло','Работа над ошибками','Повторить ошибки','Последний ответ','Правильный ответ','Одна линия','Две линии','Четыре угла','Весь билет','Выберите от','до','Цель выполнена!','Выбыла'],
+en:['Choose specific tickets','Check the number of selected tickets.','Classic lotto','Team lotto','Team','Team turn','Winner','Tie','No winner','Draw a barrel','Draw a barrel','Find the task that matches the barrel.','Find the drawn barrel','Cell','This is a different barrel. Find the matching cell.','Incorrect. The next team takes a turn.','Time is up','Review mistakes','Practise mistakes','Last answer','Correct answer','One row','Two rows','Four corners','Full ticket','Choose from','to','Goal reached!','Eliminated'],
+uk:['Виберіть конкретні квитки','Перевірте кількість вибраних квитків.','Класичне лото','Командне лото','Команда','Хід команди','Переможець','Нічия','Немає переможця','Витягніть бочонок','Витягнути бочонок','Знайдіть клітинку, завданню якої відповідає бочонок.','Знайдіть витягнутий бочонок','Клітинка','Це інший бочонок. Знайдіть відповідну клітинку.','Неправильно. Хід переходить наступній команді.','Час вийшов','Робота над помилками','Повторити помилки','Остання відповідь','Правильна відповідь','Одна лінія','Дві лінії','Чотири кути','Весь квиток','Виберіть від','до','Ціль досягнуто!','Вибула'],
+kk:['Нақты билеттерді таңдаңыз','Таңдалған билеттер санын тексеріңіз.','Классикалық лото','Командалық лото','Команда','Команда кезегі','Жеңімпаз','Тең ойын','Жеңімпаз жоқ','Бөшке алыңыз','Бөшке алу','Бөшкеге сәйкес тапсырмасы бар ұяшықты табыңыз.','Түскен бөшкені табыңыз','Ұяшық','Бұл басқа бөшке. Сәйкес ұяшықты табыңыз.','Қате. Кезек келесі командаға өтеді.','Уақыт аяқталды','Қателермен жұмыс','Қателерді қайталау','Соңғы жауап','Дұрыс жауап','Бір қатар','Екі қатар','Төрт бұрыш','Бүкіл билет','Таңдаңыз','дейін','Мақсат орындалды!','Ойыннан шықты']
+};
+const modeKeys=['chooseSpecific','invalidCount','classicMode','teamMode','team','teamTurn','teamWinner','tie','noWinner','classicIntro','drawBarrel','classicHint','findDraw','cellNumber','wrongCell','teamWrong','timeUp','reviewErrors','practiceErrors','yourLastAnswer','rightAnswer','goal_row','goal_twoRows','goal_corners','goal_full','chooseFrom','chooseTo','goalReached','eliminated'];
+for(const [lang,values] of Object.entries(modeLabels))modeKeys.forEach((key,i)=>gameWords[lang][key]=values[i]);
 return {plainAnswer,languages,fonts,gameWords,screenDefaults,t,screenText,migrate,math,patch,httpsURL,embedCode};
+})();
+
+// Optional independent visual layers. Legacy projects use the same common background and automatic layout.
+const LotoVisual = (() => {
+  const layouts=['hero','tickets','barrels','startButton','checkButton','endButton','question'];
+  const screens=['start','game','win','lose'];
+  function ensure(d){
+    if(!d)return;
+    d.sceneBackgrounds??={};d.answerStyle??='barrel';d.layout??={};
+    if(typeof d.sceneBackgrounds==='object'&&!Array.isArray(d.sceneBackgrounds)){
+      for(const screen of screens)d.sceneBackgrounds[screen]??='';
+    }
+    if(typeof d.layout==='object'&&!Array.isArray(d.layout)){
+      d.layout.enabled??=false;
+      for(const key of layouts){
+        d.layout[key]??={};
+        if(typeof d.layout[key]==='object'&&!Array.isArray(d.layout[key])){
+          d.layout[key].x??=0;d.layout[key].y??=0;d.layout[key].scale??=100;
+        }
+      }
+    }
+  }
+  function background(d,screen){return d.sceneBackgrounds?.[screens.includes(screen)?screen:'game']||d.background||'';}
+  function apply(root,d){
+    const layout=d.layout;
+    root.classList.toggle('custom-layout',layout?.enabled===true);
+    root.classList.toggle('answers-card',d.answerStyle==='card');
+    root.classList.toggle('answers-object',d.answerStyle==='object');
+    if(layout?.enabled===true)for(const key of layouts){
+      const o=layout[key]||{};
+      root.style.setProperty('--layout-'+key+'-x',(Number(o.x)||0)*12.8+'px');
+      root.style.setProperty('--layout-'+key+'-y',(Number(o.y)||0)*7.2+'px');
+      root.style.setProperty('--layout-'+key+'-scale',(Number(o.scale)||100)/100);
+    }
+  }
+  function individualObject(d,o){return d.answerStyle==='object'&&!!o?.media?.image;}
+  function optionMedia(d,o){return LotoMedia.html(individualObject(d,o)?{...o.media,image:''}:o.media,{compact:true});}
+  function answer(d,text,fallback='',o=null){
+    const individual=individualObject(d,o);
+    const value=String(text??'');
+    if(!individual&&d.answerStyle!=='card'&&d.answerStyle!=='object'&&!/\$[^$]+\$/.test(value))return LotoUI.plainAnswer(value||fallback);
+    const copy=value||!individual?'<span class="answer-copy" data-answer-copy>'+LotoUI.math(value||fallback)+'</span>':'';
+    return (individual?'<img class="answer-object-image" src="'+Loto.esc(o.media.image)+'" alt="">':'')+
+      (individual&&copy?'<span class="answer-object-label">'+copy+'</span>':copy);
+  }
+  return {ensure,background,apply,individualObject,optionMedia,answer,layouts,screens};
 })();

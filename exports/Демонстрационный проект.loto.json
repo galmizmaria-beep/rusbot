@@ -6,7 +6,7 @@
   "description": "Решай задания, выбирай бочонки и собери свой счастливый билет!",
   "questions": [
     {
-      "id": "id-zibcc7he1",
+      "id": "id-g7lfsvbnt",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -19,19 +19,31 @@
       "explanation": "1 + 1 = 2",
       "options": [
         {
-          "id": "id-djggrc7rm",
+          "id": "id-4ybi5f923",
           "text": "2",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-hor5jcrlo",
+          "id": "id-j4ixkld03",
           "text": "3",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-kygn4iswa",
+          "id": "id-z5ws85umx",
           "text": "1",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -39,10 +51,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-gxh0zw2xn",
+      "id": "id-49cw55tmh",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -55,19 +72,31 @@
       "explanation": "2 + 2 = 4",
       "options": [
         {
-          "id": "id-i8hdhfmrl",
+          "id": "id-cdiu9ufge",
           "text": "4",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-bhe6surej",
+          "id": "id-3jbbo6mex",
           "text": "5",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-gr6e0fu2u",
+          "id": "id-sm7preex6",
           "text": "3",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -75,10 +104,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-uapaasfmj",
+      "id": "id-hir3hf3aw",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -91,19 +125,31 @@
       "explanation": "3 + 3 = 6",
       "options": [
         {
-          "id": "id-sojqsf5su",
+          "id": "id-dfu0g1byg",
           "text": "6",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-k2spnbsmh",
+          "id": "id-eppsigk80",
           "text": "7",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-e7a6kzo32",
+          "id": "id-pz7vk7n0k",
           "text": "5",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -111,10 +157,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-54yqxhsrk",
+      "id": "id-dvqh525ws",
       "type": "multiple",
       "showDetails": true,
       "answerRequired": true,
@@ -127,19 +178,31 @@
       "explanation": "Чётные числа делятся на 2 без остатка.",
       "options": [
         {
-          "id": "id-c2o1l3cfa",
+          "id": "id-xfsvjpp1q",
           "text": "2",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-at1qe510y",
+          "id": "id-fbdprr7z1",
           "text": "3",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-zy806jkc3",
+          "id": "id-1j6xpjuzs",
           "text": "4",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -147,10 +210,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-4wq5i1use",
+      "id": "id-o3e703cme",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -163,19 +231,31 @@
       "explanation": "5 + 5 = 10",
       "options": [
         {
-          "id": "id-u26qp3jef",
+          "id": "id-vwpkx2n9c",
           "text": "10",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-mi1cbm3a7",
+          "id": "id-xy9hcq208",
           "text": "11",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-28g5hmgev",
+          "id": "id-3oy8uw7ll",
           "text": "9",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -183,10 +263,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-v3qo8vukn",
+      "id": "id-hc5awzetx",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -199,19 +284,31 @@
       "explanation": "6 + 6 = 12",
       "options": [
         {
-          "id": "id-vzgwdh84n",
+          "id": "id-s4kyzgea8",
           "text": "12",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-lh6eb0tnd",
+          "id": "id-bp1pm62g1",
           "text": "13",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-vg08tc22n",
+          "id": "id-xspx3rk0e",
           "text": "11",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -219,10 +316,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-05to61v3w",
+      "id": "id-os6a6kz0z",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -235,19 +337,31 @@
       "explanation": "7 + 7 = 14",
       "options": [
         {
-          "id": "id-vfuzvh3l8",
+          "id": "id-o509b3sug",
           "text": "14",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-xwch1vx5y",
+          "id": "id-1yhbe3n0k",
           "text": "15",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-3p1q4d496",
+          "id": "id-lnhxu6tcg",
           "text": "13",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -255,10 +369,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-ju2q2bou8",
+      "id": "id-6yyxs58xi",
       "type": "text",
       "showDetails": true,
       "answerRequired": true,
@@ -271,19 +390,31 @@
       "explanation": "Результат сложения — сумма.",
       "options": [
         {
-          "id": "id-itiajpgy4",
+          "id": "id-gl0t9u6j6",
           "text": "16",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-clcabppmh",
+          "id": "id-jquhwc29w",
           "text": "17",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-z7ojfp7m3",
+          "id": "id-0q53ut1ij",
           "text": "15",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -291,10 +422,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-1jg6s8od3",
+      "id": "id-bmi1ez8ka",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -307,19 +443,31 @@
       "explanation": "9 + 9 = 18",
       "options": [
         {
-          "id": "id-o4vkbzs3f",
+          "id": "id-gklynvoa4",
           "text": "18",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-ajjdrkyg4",
+          "id": "id-smiz99gvk",
           "text": "19",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-4gfvbit4b",
+          "id": "id-xe7dw92q0",
           "text": "17",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -327,10 +475,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-47vbndxug",
+      "id": "id-lo6mnk0dl",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -343,19 +496,31 @@
       "explanation": "10 + 10 = 20",
       "options": [
         {
-          "id": "id-ncicq44x6",
+          "id": "id-o13kvhkny",
           "text": "20",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-qfu3j5inc",
+          "id": "id-0l0qbxlcy",
           "text": "21",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-5r1poqid6",
+          "id": "id-pigx0jw2p",
           "text": "19",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -363,10 +528,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-vwzz0m4ql",
+      "id": "id-nnyvc9b0f",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -379,19 +549,31 @@
       "explanation": "11 + 11 = 22",
       "options": [
         {
-          "id": "id-u1434a9f4",
+          "id": "id-9k1rjikz1",
           "text": "22",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-36u8hoj6y",
+          "id": "id-krap2yksj",
           "text": "23",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-2tc93lt33",
+          "id": "id-4phtbph7b",
           "text": "21",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -399,10 +581,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-b4q2t6syd",
+      "id": "id-v6cyf6dth",
       "type": "order",
       "showDetails": true,
       "answerRequired": true,
@@ -415,19 +602,31 @@
       "explanation": "1 меньше 3, а 3 меньше 5.",
       "options": [
         {
-          "id": "id-bo0hbkvcb",
+          "id": "id-lvp9szz4d",
           "text": "1",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-cvvdny87s",
+          "id": "id-u8edno7o5",
           "text": "3",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-ekornug08",
+          "id": "id-884kx8uxh",
           "text": "5",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -435,10 +634,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-kqwbgh7jv",
+      "id": "id-zl6j5wyi7",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -451,19 +655,31 @@
       "explanation": "13 + 13 = 26",
       "options": [
         {
-          "id": "id-2zcsk9l0l",
+          "id": "id-36si7v0gk",
           "text": "26",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-5g2ujf40f",
+          "id": "id-z3ilkiu8r",
           "text": "27",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-qkej448j6",
+          "id": "id-zy6uri9iv",
           "text": "25",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -471,10 +687,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-ifdswmeqd",
+      "id": "id-rhwt0buc0",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -487,19 +708,31 @@
       "explanation": "14 + 14 = 28",
       "options": [
         {
-          "id": "id-7agmno982",
+          "id": "id-6wgz18ww7",
           "text": "28",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-xi39ng33u",
+          "id": "id-14mwdejj6",
           "text": "29",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-uzx2dcr2b",
+          "id": "id-s3p05uro7",
           "text": "27",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -507,10 +740,15 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     },
     {
-      "id": "id-3onyr3lv7",
+      "id": "id-ti21ti52o",
       "type": "single",
       "showDetails": true,
       "answerRequired": true,
@@ -523,19 +761,31 @@
       "explanation": "15 + 15 = 30",
       "options": [
         {
-          "id": "id-jt785wqs7",
+          "id": "id-urzcngouv",
           "text": "30",
-          "correct": true
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-uik6uwt7g",
+          "id": "id-uxb8txkli",
           "text": "31",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         },
         {
-          "id": "id-l2ll7uoeg",
+          "id": "id-c7n1m41ey",
           "text": "29",
-          "correct": false
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
         }
       ],
       "answers": [
@@ -543,116 +793,1711 @@
       ],
       "caseSensitive": false,
       "yo": true,
-      "spaces": true
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-44531z5kj",
+      "type": "multiple",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Выберите все чётные числа.",
+      "label": "Чётные числа",
+      "stamp": "2, 4",
+      "explanation": "Чётные числа делятся на 2 без остатка.",
+      "options": [
+        {
+          "id": "id-ooxip1hdm",
+          "text": "2",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-4s9iazxcy",
+          "text": "3",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-uj87rys36",
+          "text": "4",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "8"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-84yslep5s",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 5 + 5?",
+      "label": "5 + 5",
+      "stamp": "10",
+      "explanation": "5 + 5 = 10",
+      "options": [
+        {
+          "id": "id-cxtmofyd2",
+          "text": "10",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-ui3dm02nx",
+          "text": "11",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-cf0xogzes",
+          "text": "9",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "10"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-z9x7ccuuj",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 6 + 6?",
+      "label": "6 + 6",
+      "stamp": "12",
+      "explanation": "6 + 6 = 12",
+      "options": [
+        {
+          "id": "id-dpnal0lc6",
+          "text": "12",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-31o6hq1h1",
+          "text": "13",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-o58fu9dac",
+          "text": "11",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "12"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-9esdlveo9",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 7 + 7?",
+      "label": "7 + 7",
+      "stamp": "14",
+      "explanation": "7 + 7 = 14",
+      "options": [
+        {
+          "id": "id-t77gup33t",
+          "text": "14",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-gxj1b93mt",
+          "text": "15",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-afotr8qx6",
+          "text": "13",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "14"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-2e6ozbt44",
+      "type": "text",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Как называется результат сложения?",
+      "label": "Результат сложения",
+      "stamp": "Сумма",
+      "explanation": "Результат сложения — сумма.",
+      "options": [
+        {
+          "id": "id-rl0u3f5fc",
+          "text": "16",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-nvh9wrxtc",
+          "text": "17",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-rdo1lf247",
+          "text": "15",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "сумма"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-6cbwiukl3",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 9 + 9?",
+      "label": "9 + 9",
+      "stamp": "18",
+      "explanation": "9 + 9 = 18",
+      "options": [
+        {
+          "id": "id-hybn2yfwz",
+          "text": "18",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-hyygvx6x2",
+          "text": "19",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-blpg1w74l",
+          "text": "17",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "18"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-4ntr1l8ih",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 10 + 10?",
+      "label": "10 + 10",
+      "stamp": "20",
+      "explanation": "10 + 10 = 20",
+      "options": [
+        {
+          "id": "id-7auwl6h51",
+          "text": "20",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-xqxspg2cu",
+          "text": "21",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-t1bzla3a2",
+          "text": "19",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "20"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-vth525j0q",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 11 + 11?",
+      "label": "11 + 11",
+      "stamp": "22",
+      "explanation": "11 + 11 = 22",
+      "options": [
+        {
+          "id": "id-2jxpat22w",
+          "text": "22",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-mf3mhk7fd",
+          "text": "23",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-7u6l93l1v",
+          "text": "21",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "22"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-yrmubvc9c",
+      "type": "order",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Расположите числа от меньшего к большему.",
+      "label": "По возрастанию",
+      "stamp": "1 → 5",
+      "explanation": "1 меньше 3, а 3 меньше 5.",
+      "options": [
+        {
+          "id": "id-v2j3g7cx0",
+          "text": "1",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-8vod1g38o",
+          "text": "3",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-kjj8301be",
+          "text": "5",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "24"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-jgdfnq9tj",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 13 + 13?",
+      "label": "13 + 13",
+      "stamp": "26",
+      "explanation": "13 + 13 = 26",
+      "options": [
+        {
+          "id": "id-v6euwcauh",
+          "text": "26",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-u859d3rha",
+          "text": "27",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-63ojtn449",
+          "text": "25",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "26"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-ekcu263yu",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 14 + 14?",
+      "label": "14 + 14",
+      "stamp": "28",
+      "explanation": "14 + 14 = 28",
+      "options": [
+        {
+          "id": "id-reqk4s1g7",
+          "text": "28",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-y626fbfof",
+          "text": "29",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-e5cokxw6m",
+          "text": "27",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "28"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-cx1tnud2q",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "В школьной библиотеке на первой полке стояло 15 книг о природе, а на второй — ещё 15 книг о путешествиях. Сколько всего книг стояло на этих двух полках? Выберите бочонок с правильным ответом.",
+      "label": "15 + 15",
+      "stamp": "30",
+      "explanation": "15 + 15 = 30",
+      "options": [
+        {
+          "id": "id-p5nqeac8s",
+          "text": "30",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-vwddsyi3e",
+          "text": "31",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-14ciupbdc",
+          "text": "29",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "30"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-3k5qnjru0",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 1 + 1?",
+      "label": "1 + 1",
+      "stamp": "2",
+      "explanation": "1 + 1 = 2",
+      "options": [
+        {
+          "id": "id-fwyqazbiw",
+          "text": "2",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-vnpwq0ho0",
+          "text": "3",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-9c1za61o4",
+          "text": "1",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "2"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-g4m2p7sse",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 2 + 2?",
+      "label": "2 + 2",
+      "stamp": "4",
+      "explanation": "2 + 2 = 4",
+      "options": [
+        {
+          "id": "id-vbgkrwiv5",
+          "text": "4",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-ebx9v5y64",
+          "text": "5",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-1mrz0ozog",
+          "text": "3",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "4"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-b3v6hl8xh",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 3 + 3?",
+      "label": "3 + 3",
+      "stamp": "6",
+      "explanation": "3 + 3 = 6",
+      "options": [
+        {
+          "id": "id-qvrbpxuo1",
+          "text": "6",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-grcbid2v5",
+          "text": "7",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-6cx837017",
+          "text": "5",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "6"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-edcwm9mkl",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 7 + 7?",
+      "label": "7 + 7",
+      "stamp": "14",
+      "explanation": "7 + 7 = 14",
+      "options": [
+        {
+          "id": "id-2yacympbu",
+          "text": "14",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-nir8k13ky",
+          "text": "15",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-k7j1i9dlm",
+          "text": "13",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "14"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-0ma35sumg",
+      "type": "text",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Как называется результат сложения?",
+      "label": "Результат сложения",
+      "stamp": "Сумма",
+      "explanation": "Результат сложения — сумма.",
+      "options": [
+        {
+          "id": "id-8rioap56p",
+          "text": "16",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-9874mud9b",
+          "text": "17",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-j6fnv6p24",
+          "text": "15",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "сумма"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-0waqglak7",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 9 + 9?",
+      "label": "9 + 9",
+      "stamp": "18",
+      "explanation": "9 + 9 = 18",
+      "options": [
+        {
+          "id": "id-6i08nq5se",
+          "text": "18",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-elkl9ss65",
+          "text": "19",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-4vvy4ok5z",
+          "text": "17",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "18"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-t79qn9hec",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 10 + 10?",
+      "label": "10 + 10",
+      "stamp": "20",
+      "explanation": "10 + 10 = 20",
+      "options": [
+        {
+          "id": "id-ecrq35s2s",
+          "text": "20",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-gs1ec2woo",
+          "text": "21",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-49c17ll1h",
+          "text": "19",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "20"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-nyi9b7tn3",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 11 + 11?",
+      "label": "11 + 11",
+      "stamp": "22",
+      "explanation": "11 + 11 = 22",
+      "options": [
+        {
+          "id": "id-ovqiqshoa",
+          "text": "22",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-pujlvaer6",
+          "text": "23",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-zmebf6lde",
+          "text": "21",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "22"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-xze2wsyaj",
+      "type": "order",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Расположите числа от меньшего к большему.",
+      "label": "По возрастанию",
+      "stamp": "1 → 5",
+      "explanation": "1 меньше 3, а 3 меньше 5.",
+      "options": [
+        {
+          "id": "id-exv4s75fu",
+          "text": "1",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-76vtmzxm3",
+          "text": "3",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-tt09c2hip",
+          "text": "5",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "24"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-ogoypukow",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 13 + 13?",
+      "label": "13 + 13",
+      "stamp": "26",
+      "explanation": "13 + 13 = 26",
+      "options": [
+        {
+          "id": "id-b118rk7oj",
+          "text": "26",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-jd7dxyidp",
+          "text": "27",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-9yoqkplb7",
+          "text": "25",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "26"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-byct90gal",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 14 + 14?",
+      "label": "14 + 14",
+      "stamp": "28",
+      "explanation": "14 + 14 = 28",
+      "options": [
+        {
+          "id": "id-fqkrkyqtj",
+          "text": "28",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-1n43ubpj7",
+          "text": "29",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-lhn6rj6ei",
+          "text": "27",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "28"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-7wjyelcgc",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "В школьной библиотеке на первой полке стояло 15 книг о природе, а на второй — ещё 15 книг о путешествиях. Сколько всего книг стояло на этих двух полках? Выберите бочонок с правильным ответом.",
+      "label": "15 + 15",
+      "stamp": "30",
+      "explanation": "15 + 15 = 30",
+      "options": [
+        {
+          "id": "id-5pqfdbqnp",
+          "text": "30",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-4stdhgd98",
+          "text": "31",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-8u09u7l8k",
+          "text": "29",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "30"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-8d6x16hmb",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 1 + 1?",
+      "label": "1 + 1",
+      "stamp": "2",
+      "explanation": "1 + 1 = 2",
+      "options": [
+        {
+          "id": "id-ixyuyeylk",
+          "text": "2",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-4cz1og9xs",
+          "text": "3",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-2s850f824",
+          "text": "1",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "2"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-tn6tsuhpa",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 2 + 2?",
+      "label": "2 + 2",
+      "stamp": "4",
+      "explanation": "2 + 2 = 4",
+      "options": [
+        {
+          "id": "id-adubeh2yo",
+          "text": "4",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-rsrmp41fp",
+          "text": "5",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-xsjpoumyk",
+          "text": "3",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "4"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-auei69g9e",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 3 + 3?",
+      "label": "3 + 3",
+      "stamp": "6",
+      "explanation": "3 + 3 = 6",
+      "options": [
+        {
+          "id": "id-944r7agi7",
+          "text": "6",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-ev3uz9hf0",
+          "text": "7",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-lhrr9266g",
+          "text": "5",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "6"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-6q4y7p49r",
+      "type": "multiple",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Выберите все чётные числа.",
+      "label": "Чётные числа",
+      "stamp": "2, 4",
+      "explanation": "Чётные числа делятся на 2 без остатка.",
+      "options": [
+        {
+          "id": "id-o6obw73ow",
+          "text": "2",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-d1fxknj52",
+          "text": "3",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-n3iq3h14h",
+          "text": "4",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "8"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-eci15l3t9",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 5 + 5?",
+      "label": "5 + 5",
+      "stamp": "10",
+      "explanation": "5 + 5 = 10",
+      "options": [
+        {
+          "id": "id-fjx9waabb",
+          "text": "10",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-1pj683ry6",
+          "text": "11",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-sh0c4lk72",
+          "text": "9",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "10"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
+    },
+    {
+      "id": "id-7mwrih4j4",
+      "type": "single",
+      "showDetails": true,
+      "answerRequired": true,
+      "labelMedia": {
+        "image": ""
+      },
+      "text": "Сколько будет 6 + 6?",
+      "label": "6 + 6",
+      "stamp": "12",
+      "explanation": "6 + 6 = 12",
+      "options": [
+        {
+          "id": "id-nc4p4w2ku",
+          "text": "12",
+          "correct": true,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-ua58qk0r0",
+          "text": "13",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        },
+        {
+          "id": "id-psxh8hs3k",
+          "text": "11",
+          "correct": false,
+          "media": {
+            "image": "",
+            "audio": ""
+          }
+        }
+      ],
+      "answers": [
+        "12"
+      ],
+      "caseSensitive": false,
+      "yo": true,
+      "spaces": true,
+      "media": {
+        "image": "",
+        "audio": ""
+      },
+      "passage": ""
     }
   ],
   "tickets": [
     {
-      "id": "id-utvmpzf08",
+      "id": "id-u679ij9z1",
       "name": "Билет 1",
       "rows": 3,
       "cols": 9,
       "template": "classic",
       "cells": [
-        "id-zibcc7he1",
+        "id-g7lfsvbnt",
         null,
-        "id-gxh0zw2xn",
+        "id-49cw55tmh",
         null,
-        "id-uapaasfmj",
+        "id-hir3hf3aw",
         null,
-        "id-54yqxhsrk",
+        "id-dvqh525ws",
         null,
-        "id-4wq5i1use",
+        "id-o3e703cme",
         null,
-        "id-v3qo8vukn",
-        "id-05to61v3w",
-        "id-ju2q2bou8",
+        "id-hc5awzetx",
+        "id-os6a6kz0z",
+        "id-6yyxs58xi",
         null,
-        "id-1jg6s8od3",
+        "id-bmi1ez8ka",
         null,
-        "id-47vbndxug",
+        "id-lo6mnk0dl",
         null,
-        "id-vwzz0m4ql",
+        "id-nnyvc9b0f",
         null,
         null,
-        "id-b4q2t6syd",
-        "id-kqwbgh7jv",
+        "id-v6cyf6dth",
+        "id-zl6j5wyi7",
         null,
-        "id-ifdswmeqd",
+        "id-rhwt0buc0",
         null,
-        "id-3onyr3lv7"
+        "id-ti21ti52o"
       ]
     },
     {
-      "id": "id-rdckm0lr5",
+      "id": "id-woc8ax5g2",
       "name": "Билет 2",
       "rows": 3,
       "cols": 9,
       "template": "classic",
       "cells": [
-        "id-54yqxhsrk",
+        "id-44531z5kj",
         null,
-        "id-4wq5i1use",
+        "id-84yslep5s",
         null,
-        "id-v3qo8vukn",
+        "id-z9x7ccuuj",
         null,
-        "id-05to61v3w",
+        "id-9esdlveo9",
         null,
-        "id-ju2q2bou8",
+        "id-2e6ozbt44",
         null,
-        "id-1jg6s8od3",
-        "id-47vbndxug",
-        "id-vwzz0m4ql",
+        "id-6cbwiukl3",
+        "id-4ntr1l8ih",
+        "id-vth525j0q",
         null,
-        "id-b4q2t6syd",
+        "id-yrmubvc9c",
         null,
-        "id-kqwbgh7jv",
+        "id-jgdfnq9tj",
         null,
-        "id-ifdswmeqd",
+        "id-ekcu263yu",
         null,
         null,
-        "id-3onyr3lv7",
-        "id-zibcc7he1",
+        "id-cx1tnud2q",
+        "id-3k5qnjru0",
         null,
-        "id-gxh0zw2xn",
+        "id-g4m2p7sse",
         null,
-        "id-uapaasfmj"
+        "id-b3v6hl8xh"
       ]
     },
     {
-      "id": "id-pjer9fiwe",
+      "id": "id-yu7w0ts00",
       "name": "Билет 3",
       "rows": 3,
       "cols": 9,
       "template": "classic",
       "cells": [
-        "id-05to61v3w",
+        "id-edcwm9mkl",
         null,
-        "id-ju2q2bou8",
+        "id-0ma35sumg",
         null,
-        "id-1jg6s8od3",
+        "id-0waqglak7",
         null,
-        "id-47vbndxug",
+        "id-t79qn9hec",
         null,
-        "id-vwzz0m4ql",
+        "id-nyi9b7tn3",
         null,
-        "id-b4q2t6syd",
-        "id-kqwbgh7jv",
-        "id-ifdswmeqd",
+        "id-xze2wsyaj",
+        "id-ogoypukow",
+        "id-byct90gal",
         null,
-        "id-3onyr3lv7",
+        "id-7wjyelcgc",
         null,
-        "id-zibcc7he1",
+        "id-8d6x16hmb",
         null,
-        "id-gxh0zw2xn",
+        "id-tn6tsuhpa",
         null,
         null,
-        "id-uapaasfmj",
-        "id-54yqxhsrk",
+        "id-auei69g9e",
+        "id-6q4y7p49r",
         null,
-        "id-4wq5i1use",
+        "id-eci15l3t9",
         null,
-        "id-v3qo8vukn"
+        "id-7mwrih4j4"
       ]
     }
   ],
@@ -662,7 +2507,12 @@
     "max": 3,
     "emoji": "❤️",
     "lifeFormat": "repeat",
-    "faded": true
+    "faded": true,
+    "mode": "free",
+    "goal": "full",
+    "ticketSelection": "random",
+    "unlimitedLives": false,
+    "timerSeconds": 0
   },
   "design": {
     "table": "#155849",
@@ -697,7 +2547,52 @@
     "barrelSkin": "oak",
     "barrelImage": "",
     "answerAnimation": "fade",
-    "animationDuration": 350
+    "animationDuration": 350,
+    "sceneBackgrounds": {
+      "start": "",
+      "game": "",
+      "win": "",
+      "lose": ""
+    },
+    "answerStyle": "barrel",
+    "layout": {
+      "enabled": false,
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "scale": 100
+      },
+      "tickets": {
+        "x": 0,
+        "y": 0,
+        "scale": 100
+      },
+      "barrels": {
+        "x": 0,
+        "y": 0,
+        "scale": 100
+      },
+      "startButton": {
+        "x": 0,
+        "y": 0,
+        "scale": 100
+      },
+      "checkButton": {
+        "x": 0,
+        "y": 0,
+        "scale": 100
+      },
+      "endButton": {
+        "x": 0,
+        "y": 0,
+        "scale": 100
+      },
+      "question": {
+        "x": 0,
+        "y": 0,
+        "scale": 100
+      }
+    }
   },
   "hero": {
     "image": "",

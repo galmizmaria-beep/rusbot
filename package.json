@@ -1,9 +1,9 @@
 {
   "name": "loto-studio",
-  "version": "1.9.0",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
-    "test": "node tests/core.test.js && node tests/editor.test.mjs && node tests/media.test.mjs && node tests/storage.test.mjs",
+    "test": "node tests/core.test.js && node tests/editor.test.mjs && node tests/media.test.mjs && node tests/storage.test.mjs && node tests/modes.test.mjs && node tests/teacher-tools.test.mjs",
     "build": "python3 build.py"
   },
   "devDependencies": {

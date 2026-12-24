@@ -21,3 +21,10 @@ await assert.rejects(app(null,{getItem:()=>null,setItem:()=>{throw Error('QuotaE
 const fallback=app(null);await fallback.put('fallback',{value:7});assert.equal((await app(null).get('fallback')).value,7);
 console.log('✓ IndexedDB: черновик 7 МБ при переполненном localStorage, восстановление рисунка, порядок записей и снимок данных.');
 console.log('✓ Резервное хранилище и честная ошибка при отказе обоих способов.');
+// The title change is journaled synchronously even when media exceeds quota.
+const prior=app(),big=await prior.editorDraft(),changed={...big,project:{...big.project,title:'Последнее изменение'}};
+const writing=prior.put('editor',changed);const immediate=JSON.parse(memory.get('loto-draft-v2:editor'));
+assert.ok(immediate.deltas?.length,'used a tiny delta for media-rich project');assert.ok(JSON.stringify(immediate).includes('Последнее изменение'));
+await writing;assert.equal((await app().editorDraft()).project.title,'Последнее изменение');
+const smallValue={value:'latest'};const pending=first.put('journal-test',smallValue);assert.equal(JSON.parse(memory.get('loto-draft-v2:journal-test')).data.value,'latest');await pending;
+console.log('✓ Последние изменения записываются синхронно: полный черновик или небольшой журнал изменений для большого проекта.');
