@@ -177,3 +177,6 @@
 .game.editing .title-element:hover{outline:1px dashed #dcb57199;outline-offset:4px}
 .game.editing .title-drag-hint{position:absolute;left:50%;top:0;transform:translate(-50%,-100%);white-space:nowrap;display:none;background:#221a12d9;border:1px solid #dcb57180;color:#ffe5ba;padding:3px 8px;font:11px Arial,sans-serif;border-radius:5px;pointer-events:none}
 .game.editing .title-element:hover .title-drag-hint{display:block}
+
+/* Skipped answers are not collected barrels. */
+.ticket-cell.skipped{box-shadow:inset 0 0 0 2px var(--wrong);background:var(--cell);opacity:1;cursor:default}.skipped-cell-mark{color:var(--wrong);font-weight:bold;font-size:1.55em;line-height:1}

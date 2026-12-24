@@ -34,6 +34,7 @@ const ids=new Set();p.questions.forEach((q,i)=>{const name=`Задание ${i+1
 const tids=new Set();p.tickets.forEach((t,i)=>{if(!t||typeof t.id!=='string'||tids.has(t.id)){errors.push('Повторный ID билета.');return;}tids.add(t.id);if(typeof t.name!=='string'||!['classic','learning'].includes(t.template))errors.push('Повреждены настройки билета.');if(!Number.isInteger(t.rows)||t.rows<2||t.rows>5||!Number.isInteger(t.cols)||t.cols<2||t.cols>9||!Array.isArray(t.cells)||t.cells.length!==t.rows*t.cols){errors.push(`Билет ${i+1}: неверная сетка.`);return;}if(!t.cells.some(Boolean))errors.push(`Билет ${i+1}: нет заданий.`);if(t.cells.some(id=>id!==null&&!ids.has(id)))errors.push(`Билет ${i+1}: потеряна связь с заданием.`);if(t.template==='classic'&&(t.rows!==3||t.cols!==9||[0,1,2].some(r=>t.cells.slice(r*9,r*9+9).filter(Boolean).length!==5)))errors.push(`Билет ${i+1}: в классическом билете нужно по 5 заданий в строке.`);});
 if(!Number.isInteger(p.rules.lives)||p.rules.lives<1||p.rules.lives>10||!Number.isInteger(p.rules.min)||!Number.isInteger(p.rules.max)||p.rules.min<1||p.rules.max>6||p.rules.min>p.rules.max||p.rules.max>p.tickets.length)errors.push('Проверьте число жизней и диапазон билетов.');
 if(p.rules.mode!==undefined&&!['free','classic','team'].includes(p.rules.mode)||p.rules.goal!==undefined&&!['full','row','twoRows','corners'].includes(p.rules.goal)||p.rules.ticketSelection!==undefined&&!['random','manual'].includes(p.rules.ticketSelection)||p.rules.unlimitedLives!==undefined&&typeof p.rules.unlimitedLives!=='boolean'||p.rules.timerSeconds!==undefined&&(!Number.isInteger(p.rules.timerSeconds)||p.rules.timerSeconds<0||p.rules.timerSeconds>10800))errors.push('Некорректные настройки режима игры.');
+if(p.rules.wrongAnswerAction!==undefined&&!['retry','next','turn'].includes(p.rules.wrongAnswerAction))errors.push('Некорректное действие при неверном ответе.');
 if(p.rules.mode==='team'&&(p.tickets.length<2||p.rules.max<2))errors.push('Командному лото нужны как минимум два билета.');
 if(p.rules.goal==='twoRows'&&p.tickets.some(t=>t&&Array.isArray(t.cells)&&Number.isInteger(t.cols)&&t.cols>0&&Array.from({length:t.rows},(_,r)=>t.cells.slice(r*t.cols,(r+1)*t.cols).some(Boolean)).filter(Boolean).length<2))errors.push('Для победы по двум линиям в каждом билете нужны минимум две непустые строки.');
 
@@ -62,7 +63,7 @@ function ticketGoal(t,done,goal='full',allow=()=>true){const rows=ticketRows(t,a
 class Session{
 constructor(p,count,{selectedTickets,practiceKeys,preview=false}={}){
  this.p=p;this.mode=preview||practiceKeys?'free':(p.rules.mode||'free');this.goal=preview||practiceKeys?'full':(p.rules.goal||'full');
- this.practice=!!practiceKeys;this.allowed=practiceKeys?new Set(practiceKeys):null;
+ this.practice=!!practiceKeys;this.wrongAction=practiceKeys?'retry':(p.rules.wrongAnswerAction||'legacy');this.skipped=new Set();this.retryKey=null;this.allowed=practiceKeys?new Set(practiceKeys):null;
  if(this.mode==='team')count=Math.max(2,Number(count)||2);
  if(practiceKeys)this.tickets=p.tickets.filter(t=>t.cells.some((id,i)=>id&&this.allowed.has(t.id+':'+i)));
  else if(selectedTickets)this.tickets=[...new Set(selectedTickets)].map(id=>p.tickets.find(t=>t.id===id)).filter(Boolean).slice(0,count);
@@ -76,8 +77,8 @@ constructor(p,count,{selectedTickets,practiceKeys,preview=false}={}){
 }
 remaining(now=Date.now()){return this.deadline?Math.max(0,Math.ceil((this.deadline-now)/1000)):null;}
 expire(now=Date.now()){if(this.status!=='playing'||!this.deadline||now<this.deadline)return false;this.timedOut=true;if(this.mode==='team')this.finishTeams(true);else this.status='lose';return true;}
-allowedCell(key){if(this.status!=='playing'||this.done.has(key)||this.allowed&&!this.allowed.has(key))return false;if(this.mode==='classic')return key===this.drawn&&this.keys.includes(key);if(this.mode==='team'){const t=this.teams[this.turn];return !!t&&!t.eliminated&&!t.goal&&this.keys.includes(key)&&key.startsWith(t.id+':');}return true;}
-draw(){if(this.mode!=='classic'||this.status!=='playing')return null;if(this.drawn)return this.drawn;const needed=k=>!this.done.has(k)&&!this.finishedTicket(this.tickets.find(t=>k.startsWith(t.id+':')));this.drawBag=this.drawBag.filter(needed);if(!this.drawBag.length)this.drawBag=shuffle(this.keys.filter(needed));this.drawn=this.drawBag.shift()||null;return this.drawn;}
+allowedCell(key){if(this.status!=='playing'||this.done.has(key)||this.skipped.has(key)||this.retryKey&&key!==this.retryKey||this.allowed&&!this.allowed.has(key))return false;if(this.mode==='classic')return key===this.drawn&&this.keys.includes(key);if(this.mode==='team'){const t=this.teams[this.turn];return !!t&&!t.eliminated&&!t.goal&&this.keys.includes(key)&&key.startsWith(t.id+':');}return true;}
+draw(){if(this.mode!=='classic'||this.status!=='playing')return null;if(this.drawn)return this.drawn;const needed=k=>!this.done.has(k)&&!this.skipped.has(k)&&!this.finishedTicket(this.tickets.find(t=>k.startsWith(t.id+':')));this.drawBag=this.drawBag.filter(needed);if(!this.drawBag.length)this.drawBag=shuffle(this.keys.filter(needed));this.drawn=this.drawBag.shift()||null;return this.drawn;}
 ticketClosed(t){return t.cells.filter((id,i)=>id&&(!this.allowed||this.allowed.has(t.id+':'+i))&&this.done.has(t.id+':'+i)).length;}
 ticketTotal(t){return t.cells.filter((id,i)=>id&&(!this.allowed||this.allowed.has(t.id+':'+i))).length;}
 finishedTicket(t){return ticketGoal(t,this.done,this.goal,i=>!this.allowed||this.allowed.has(t.id+':'+i));}
@@ -95,14 +96,17 @@ advanceTurn(){
   const t=this.teams[next];if(!t.goal&&!t.eliminated){this.turn=next;this.lives=t.lives;return;}}
  this.finishTeams();
 }
-success(key){this.done.add(key);if(this.mode==='classic')this.drawn=null;
- if(this.mode==='team'){const team=this.teams[this.turn];team.points++;team.goal=this.finishedTicket(this.tickets[this.turn]);if(team.goal)this.pendingTeamFinish=true;this.advanceTurn();}
- else if(this.goal==='full'?this.done.size===this.total:this.tickets.every(t=>this.finishedTicket(t)))this.status='win';
+remainingKeys(t){return this.keys.some(k=>(!t||k.startsWith(t.id+':'))&&!this.done.has(k)&&!this.skipped.has(k));}
+settleSkipped(){if(this.wrongAction==='next'&&this.status==='playing'&&this.tickets.every(t=>this.finishedTicket(t)||!this.remainingKeys(t)))this.status='lose';}
+success(key){this.retryKey=null;this.done.add(key);if(this.mode==='classic')this.drawn=null;
+ if(this.mode==='team'){const team=this.teams[this.turn];team.points++;team.goal=this.finishedTicket(this.tickets[this.turn]);if(team.goal)this.pendingTeamFinish=true;else if(this.wrongAction==='next'&&!this.remainingKeys(this.tickets[this.turn]))team.eliminated=true;this.advanceTurn();}
+ else if(this.goal==='full'?this.done.size===this.total:this.tickets.every(t=>this.finishedTicket(t)))this.status='win';else this.settleSkipped();
 }
 failure(key,q,answer){
  const record=this.mistakes[key]||(this.mistakes[key]={key,questionId:q.id,attempts:0,answer:null});record.attempts++;record.answer=clone(answer);this.errors++;
- if(this.mode==='team'){const team=this.teams[this.turn];team.errors++;if(!this.unlimited)team.lives=Math.max(0,team.lives-1);team.eliminated=!this.unlimited&&team.lives===0;this.lives=team.lives;this.advanceTurn();}
- else if(!this.unlimited){this.lives=Math.max(0,this.lives-1);if(!this.lives)this.status='lose';}
+ if(this.wrongAction==='next'){this.skipped.add(key);if(this.mode==='classic')this.drawn=null;}
+ if(this.mode==='team'){const team=this.teams[this.turn];team.errors++;if(!this.unlimited)team.lives=Math.max(0,team.lives-1);team.eliminated=(!this.unlimited&&team.lives===0)||(this.wrongAction==='next'&&!this.remainingKeys(this.tickets[this.turn]));this.lives=team.lives;if(this.wrongAction==='retry'&&!team.eliminated){this.retryKey=key;return;}this.retryKey=null;this.advanceTurn();}
+ else{if(!this.unlimited){this.lives=Math.max(0,this.lives-1);if(!this.lives)this.status='lose';}if(this.wrongAction==='retry'&&this.status==='playing')this.retryKey=key;else this.retryKey=null;this.settleSkipped();}
 }
 complete(key,q){if(this.expire()||!this.allowedCell(key)||!(q.type==='passage'||q.type==='audio'&&q.answerRequired===false))return 'blocked';this.success(key);return 'complete';}
 check(key,q,answer){if(this.expire()||!this.allowedCell(key)||q.type==='passage'||q.type==='audio'&&q.answerRequired===false)return 'blocked';if(answer==null||typeof answer==='string'&&!answer.trim()||Array.isArray(answer)&&!answer.length)return 'empty';const signature=JSON.stringify(answer);if(this.rejected[key]===signature)return 'blocked';if(correct(q,answer)){this.success(key);return 'correct';}this.rejected[key]=signature;this.failure(key,q,answer);return 'wrong';}

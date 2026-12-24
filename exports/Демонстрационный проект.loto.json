@@ -2512,7 +2512,8 @@
     "goal": "full",
     "ticketSelection": "random",
     "unlimitedLives": false,
-    "timerSeconds": 0
+    "timerSeconds": 0,
+    "wrongAnswerAction": "retry"
   },
   "design": {
     "table": "#155849",
