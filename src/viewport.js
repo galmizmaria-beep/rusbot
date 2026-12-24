@@ -14,10 +14,34 @@ const LotoViewport = (() => {
       const padY=(parseFloat(computed.paddingTop)||0)+(parseFloat(computed.paddingBottom)||0);
       const mini=box.classList?.contains('mini-barrel'),wood=box.classList?.contains('wood');
       const card=root.classList?.contains('answers-card'),object=root.classList?.contains('answers-object');
+      // Move only the answer text. For an individual PNG, keep its existing
+      // image/label layout at zero; a nonzero offset may bring the label onto
+      // the artwork, but must never move the image or its click target.
+      const owner=wood?box:box.parentElement?.classList?.contains('individual-object')?box.parentElement:null;
+      const offsetX=Number(root.style?.getPropertyValue?.('--answer-offset-x'))||0;
+      const offsetY=Number(root.style?.getPropertyValue?.('--answer-offset-y'))||0;
+      let dx=0,dy=0,remainingWidth=Infinity,remainingHeight=Infinity;
+      if(owner&&(offsetX||offsetY)){
+        const w=owner.clientWidth,h=owner.clientHeight;
+        const x=wood?w/2:box.offsetLeft+box.clientWidth/2,y=wood?h/2:box.offsetTop+box.clientHeight/2;
+        const marginX=Math.min(6,w*.06),marginY=Math.min(6,h*.06);
+        const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+        // Respect the requested percentage unless the label would leave the
+        // physical object completely; keep space for readable/scrollable text.
+        const edgeX=Math.min(w/2,marginX+8),edgeY=Math.min(h/2,marginY+8);
+        const cx=clamp(x+w*offsetX/100,edgeX,w-edgeX),cy=clamp(y+h*offsetY/100,edgeY,h-edgeY);
+        dx=cx-x;dy=cy-y;
+        // Limit the fitted text dimensions around its new centre, rather
+        // than cropping the words when shifting towards the object's edge.
+        remainingWidth=2*Math.min(cx-marginX,w-marginX-cx);
+        remainingHeight=2*Math.min(cy-marginY,h-marginY-cy);
+      }
+      if(owner&&owner!==box)box.style.overflow=(offsetX||offsetY)?'visible':'';
+
       // Keep inscription in the central area of the artwork, away from rounded edges.
       let width=box.clientWidth-padX,height=box.clientHeight-padY;
       if(wood&&!card){width=Math.min(width,box.clientWidth*(object ? .54 : .82));height=Math.min(height,box.clientHeight*(object ? .32 : .76));}
-      width=Math.max(1,Math.floor(width));height=Math.max(1,Math.floor(height));
+      width=Math.max(1,Math.floor(Math.min(width,remainingWidth)));height=Math.max(1,Math.floor(Math.min(height,remainingHeight)));
       label.style.width=width+'px';
       const original=Math.max(1,parseFloat(textStyle.fontSize)||parseFloat(computed.fontSize)||22),minimum=Math.min(original,mini?7:10);
       const fits=()=>label.scrollWidth<=width+1&&label.scrollHeight<=height+1;
@@ -32,6 +56,7 @@ const LotoViewport = (() => {
       // Very long text at the readability floor remains fully available by
       // scrolling rather than being clipped or scaled into illegibility.
       label.style.maxHeight=height+'px';label.style.overflow=fits()?'visible':'auto';
+      if(dx||dy)label.style.transform=`translate(${dx}px,${dy}px)`;
     });
   }
   function fitContents(root){fitAnswerCopies(root);root.querySelectorAll?.('[data-fit-box]').forEach(box=>{const body=box.firstElementChild;if(!body||!box.clientWidth||!box.clientHeight)return;if(box.classList.contains('answer-fit')&&root.classList?.contains('large-barrels')){body.style.width='';body.style.transform='none';return;}const style=typeof getComputedStyle==='function'?getComputedStyle(box):{};const width=box.clientWidth-(parseFloat(style.paddingLeft)||0)-(parseFloat(style.paddingRight)||0),height=box.clientHeight-(parseFloat(style.paddingTop)||0)-(parseFloat(style.paddingBottom)||0);body.style.width=width+'px';body.style.transform='none';

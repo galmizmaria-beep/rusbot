@@ -139,3 +139,41 @@
 .game.large-barrels .answer-zone .answer-fit::-webkit-scrollbar{width:9px;height:9px}
 .game.large-barrels .answer-zone .answer-fit::-webkit-scrollbar-thumb{background:#a7804c;border-radius:8px}
 .game.large-barrels .answer-zone .answer-fit::-webkit-scrollbar-track{background:#eadcc3;border-radius:8px}
+
+/* 2.3: optional title-only stage. All other screens retain their original layout. */
+.game .title-canvas-layout{position:relative;display:block;width:100%;height:100%;padding:0!important;overflow:hidden}
+.game .title-canvas{position:absolute;inset:0;overflow:hidden;isolation:isolate;color:#fff4d8}
+.game.title-cover-active .title-canvas{background:var(--title-cover-image) center/cover no-repeat}
+.game .title-element{position:absolute;transform:translate(-50%,-50%) scale(var(--title-element-scale,1));transform-origin:center;box-sizing:border-box;text-align:center;pointer-events:none;z-index:2;min-width:30px}
+.game .title-title{width:850px;max-width:95%}
+.game .title-title h1{font:normal var(--title-size,47px)/1.16 var(--game-font),Georgia,serif;color:#fff4d8;margin:0;text-shadow:0 3px 8px #000b;overflow-wrap:anywhere}
+.game .title-description{width:650px;max-width:94%}
+.game .title-description p{font:normal var(--instruction-size,14px)/1.5 var(--game-font),Georgia,serif;color:#fff4d8;text-shadow:0 2px 6px #000d;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.game .title-hero{width:280px;height:370px;z-index:1}
+.game .title-hero-image{position:relative;display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;pointer-events:none}
+.game .title-hero-shadow::before{content:'';position:absolute;bottom:1%;left:18%;width:64%;height:7%;border-radius:50%;background:#0007;filter:blur(8px);z-index:0}
+.game .title-name{width:320px;font:bold var(--hero-name-size,13px)/1.3 var(--game-font),Georgia,serif;color:var(--accent);text-shadow:0 2px 5px #000b}
+.game .title-speech{width:320px;font:normal var(--hero-line-size,14px)/1.5 var(--game-font),Georgia,serif;color:#fff4d8;white-space:pre-wrap;overflow-wrap:anywhere;text-shadow:0 2px 5px #000d}
+.game .title-button{width:280px;height:100px;z-index:10;pointer-events:auto}
+.game .title-play-button{box-sizing:border-box;width:100%;height:100%;min-height:0;display:block;margin:0;padding:14px;border:0;border-radius:20px;font:bold 22px/1.1 var(--game-font),Georgia,serif;pointer-events:auto}
+.game .title-play-button.title-play-image{background:transparent!important;box-shadow:none!important;border:0!important;padding:0!important}
+.game .title-play-image img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.game .title-play-image:hover:not(:disabled){filter:brightness(1.13) drop-shadow(0 3px 6px #0006)}
+.game .title-play-hotspot{background:transparent!important;box-shadow:none!important;border:0!important;color:transparent!important}
+.game .title-play-hotspot:focus-visible{outline:2px solid var(--accent)}
+.game.editing .title-play-hotspot{outline:2px dashed var(--accent);background:#dcb57118!important}
+.game.editing .title-play-hotspot::after{content:'Активная зона';color:var(--accent);font:13px Arial,sans-serif}
+.game .title-rules{width:560px;max-width:94%}
+.game .title-rules .game-instruction{margin:0;display:flex;justify-content:center;gap:12px;color:#fff4d8;text-shadow:0 2px 5px #000b}
+.game .title-choice{width:600px;max-width:96%;z-index:11;pointer-events:auto;padding:8px 14px;background:#281a12cf;border-radius:12px;border:1px solid #ffffff20}
+.game .title-choice .choose-label{margin:0 0 6px;color:#fff4d8;font-size:var(--choose-size,14px)}
+.game .title-choice .count-choices{margin:0;gap:6px;max-height:180px;overflow:auto;justify-content:center}
+.game .title-choice .count-choice,.game .title-choice .manual-ticket{margin:0}
+.game .title-choice .manual-range{margin:5px 0 0;color:#e5d9c7}
+.game .title-message{position:absolute;z-index:20;bottom:8px;left:2%;right:2%;margin:0;text-align:center;pointer-events:none;color:#fff4d8;background:#2d1f15b0}
+.game .title-message:empty{display:none}
+.game.editing .title-element{pointer-events:auto;cursor:grab;touch-action:none}
+.game.editing .title-element:active{cursor:grabbing}
+.game.editing .title-element:hover{outline:1px dashed #dcb57199;outline-offset:4px}
+.game.editing .title-drag-hint{position:absolute;left:50%;top:0;transform:translate(-50%,-100%);white-space:nowrap;display:none;background:#221a12d9;border:1px solid #dcb57180;color:#ffe5ba;padding:3px 8px;font:11px Arial,sans-serif;border-radius:5px;pointer-events:none}
+.game.editing .title-element:hover .title-drag-hint{display:block}

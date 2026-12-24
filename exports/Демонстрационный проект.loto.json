@@ -2592,7 +2592,9 @@
         "y": 0,
         "scale": 100
       }
-    }
+    },
+    "answerOffsetX": 0,
+    "answerOffsetY": 0
   },
   "hero": {
     "image": "",
@@ -2637,6 +2639,88 @@
     "winImage": "",
     "loseImage": "",
     "winImageSize": 240,
-    "loseImageSize": 240
+    "loseImageSize": 240,
+    "startCoverImage": "",
+    "startButtonImage": "",
+    "startLayout": {
+      "mode": "standard",
+      "cover": {
+        "button": {
+          "x": 50,
+          "y": 83,
+          "scale": 100,
+          "show": true
+        },
+        "description": {
+          "x": 50,
+          "y": 72,
+          "scale": 100,
+          "show": false
+        },
+        "rules": {
+          "x": 50,
+          "y": 94,
+          "scale": 100,
+          "show": false
+        },
+        "choice": {
+          "x": 50,
+          "y": 65,
+          "scale": 100,
+          "show": true
+        }
+      },
+      "free": {
+        "title": {
+          "x": 63,
+          "y": 20,
+          "scale": 100,
+          "show": true
+        },
+        "description": {
+          "x": 63,
+          "y": 42,
+          "scale": 100,
+          "show": true
+        },
+        "hero": {
+          "x": 22,
+          "y": 67,
+          "scale": 100,
+          "show": true
+        },
+        "name": {
+          "x": 22,
+          "y": 31,
+          "scale": 100,
+          "show": false
+        },
+        "speech": {
+          "x": 22,
+          "y": 42,
+          "scale": 100,
+          "show": false
+        },
+        "button": {
+          "x": 64,
+          "y": 78,
+          "scale": 100,
+          "show": true
+        },
+        "rules": {
+          "x": 64,
+          "y": 91,
+          "scale": 100,
+          "show": false
+        },
+        "choice": {
+          "x": 64,
+          "y": 62,
+          "scale": 100,
+          "show": true
+        },
+        "shadow": false
+      }
+    }
   }
 }
