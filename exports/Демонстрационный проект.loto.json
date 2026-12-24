@@ -2620,6 +2620,11 @@
       "x": 0,
       "y": 0,
       "scale": 100
+    },
+    "startPosition": {
+      "x": 0,
+      "y": 0,
+      "scale": 100
     }
   },
   "screens": {

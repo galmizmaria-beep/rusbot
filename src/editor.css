@@ -11,6 +11,15 @@
 
 .pdf-preview{display:flex;align-items:center;gap:12px;text-align:left}.pdf-preview img{width:64px;height:88px;object-fit:contain;background:white;border:1px solid #ddd;border-radius:4px}
 
-.layout-details{border:1px solid #d6dccb;border-radius:9px;padding:8px 10px;margin:8px 0;background:#f8faf5}
-.layout-details>summary{cursor:pointer;font-size:12px;font-weight:600;line-height:1.5}
-.layout-details[open]>summary{margin-bottom:8px}
+/* Keep collapsible settings consistent with the dark editor. */
+.layout-details{border:1px solid #ffffff20;border-radius:9px;padding:8px 10px;margin:8px 0;background:#23242b;color:var(--text)}
+.layout-details>summary{cursor:pointer;font-size:12px;font-weight:600;line-height:1.5;color:var(--text)}
+.layout-details>summary::marker{color:var(--violet)}
+.layout-details>summary:focus-visible{outline:2px solid var(--violet);outline-offset:3px;border-radius:3px}
+.layout-details[open]{background:#222129;border-color:#b5a0ee55}
+.layout-details[open]>summary{margin-bottom:8px;color:#d9c9fa}
+/* Native option menus inherit a coherent foreground/background pair, even
+   when a light OS appearance is used with the always-dark editor. */
+.settings select,.preview-toolbar select,dialog select{color-scheme:dark;color:var(--text)}
+.settings select option,.settings select optgroup,.preview-toolbar select option,.preview-toolbar select optgroup,dialog select option,dialog select optgroup{background-color:#23242b;color:#e9e8ee}
+.settings select option:disabled,.preview-toolbar select option:disabled,dialog select option:disabled{color:#aaa5b3}

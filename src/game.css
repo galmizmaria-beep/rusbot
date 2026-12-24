@@ -84,6 +84,10 @@
 .game .board-layout.with-hero>.hero-companion{isolation:auto;overflow:visible}
 .game .board-layout.with-hero .hero-portrait{translate:var(--hero-game-x,0px) var(--hero-game-y,0px);scale:var(--hero-game-scale,1);position:relative;z-index:5;overflow:visible}
 .game.hero-position-custom:not(.editing) .board-layout .hero-portrait,.game.hero-position-custom:not(.editing) .board-layout .hero-portrait .hero{pointer-events:none}
+/* Independent title portrait movement; only artwork moves, not the greeting or the start button. */
+.game .start-screen .hero-intro{isolation:auto;overflow:visible}
+.game .start-screen .hero-portrait{translate:calc(var(--hero-start-x,0px) / var(--hero-start-fit-scale,1)) calc(var(--hero-start-y,0px) / var(--hero-start-fit-scale,1));scale:var(--hero-start-scale,1);position:relative;z-index:5;overflow:visible}
+.game.hero-start-position-custom:not(.editing) .start-screen .hero-portrait,.game.hero-start-position-custom:not(.editing) .start-screen .hero-portrait .hero{pointer-events:none}
 .game.custom-layout .loto-ticket{translate:var(--layout-tickets-x) var(--layout-tickets-y);scale:var(--layout-tickets-scale);position:relative}
 .game.custom-layout .answer-fit,.game.custom-layout .question-panel{overflow:visible}
 .game.custom-layout .answer-inputs,.game.custom-layout .barrel-rest{translate:var(--layout-barrels-x) var(--layout-barrels-y);scale:var(--layout-barrels-scale);position:relative;z-index:2}
@@ -116,3 +120,22 @@
 
 /* Independent, optional result artwork; one headline, one description, one set of stats. */
 .end-screen>.result-image{display:block;width:min(100%,520px);height:var(--result-image-size,240px);object-fit:contain;object-position:center bottom;margin:0 auto 12px;pointer-events:none}
+
+/* 2.2: enlarged barrels use actual slots and an independent scrollable tray.
+   Scaling the entire group at high sizes defeats the size slider. */
+.game.large-barrels{--large-answer-height:max(230px,calc(var(--barrel-size) + 108px));--large-slot:max(140px,calc(var(--barrel-size) + 16px))}
+.game.large-barrels .board-layout,.game.large-barrels .board-layout.with-hero{grid-template-rows:56px 20px 4px var(--large-answer-height) 36px minmax(0,1fr) 22px}
+.game.large-barrels .board-layout.with-hero>.hero-companion{grid-template-rows:var(--large-answer-height) 36px minmax(0,1fr)}
+.game.large-barrels .answer-zone .answer-fit{overflow:auto!important;scrollbar-color:#ad8555 #eadcc3;scrollbar-width:auto;overscroll-behavior:contain}
+.game.large-barrels .answer-zone .answer-fit>.answer-inputs{width:max-content;min-width:100%;min-height:100%;box-sizing:border-box;flex-wrap:nowrap;justify-content:center;padding:8px 12px 12px;gap:12px;transform:none}
+.game.large-barrels .answer-zone .answer-choice,.game.large-barrels .answer-zone .order-item{flex:0 0 max(160px,var(--large-slot));width:max(160px,var(--large-slot));min-width:max(160px,var(--large-slot));max-width:max(160px,var(--large-slot))}
+.game.large-barrels .answer-zone .barrel-slot,.game.large-barrels .barrel-rest .barrel-slot{width:var(--large-slot);height:var(--large-slot)}
+.game.large-barrels .answer-zone .barrel-slot>.wood{max-width:none}
+.game.large-barrels.answers-card .answer-zone .answer-choice,.game.large-barrels.answers-card .answer-zone .order-item{flex:0 0 max(180px,calc(var(--barrel-size) * 2.2));width:max(180px,calc(var(--barrel-size) * 2.2));min-width:max(180px,calc(var(--barrel-size) * 2.2));max-width:max(180px,calc(var(--barrel-size) * 2.2))}
+.game.large-barrels.answers-card .answer-zone .barrel-slot{width:max(180px,calc(var(--barrel-size) * 2.2));height:var(--large-slot)}
+.game.large-barrels .answer-zone .order-item{display:flex;flex-direction:column;align-items:center;gap:4px}
+.game .answer-copy{box-sizing:border-box;scrollbar-width:thin;overscroll-behavior:contain}
+.game .answer-copy .katex-display{max-width:100%}
+.game.large-barrels .answer-zone .answer-fit::-webkit-scrollbar{width:9px;height:9px}
+.game.large-barrels .answer-zone .answer-fit::-webkit-scrollbar-thumb{background:#a7804c;border-radius:8px}
+.game.large-barrels .answer-zone .answer-fit::-webkit-scrollbar-track{background:#eadcc3;border-radius:8px}
