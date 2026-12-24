@@ -23,3 +23,29 @@
 .settings select,.preview-toolbar select,dialog select{color-scheme:dark;color:var(--text)}
 .settings select option,.settings select optgroup,.preview-toolbar select option,.preview-toolbar select optgroup,dialog select option,dialog select optgroup{background-color:#23242b;color:#e9e8ee}
 .settings select option:disabled,.preview-toolbar select option:disabled,dialog select option:disabled{color:#aaa5b3}
+
+/* Compact editor shell: only the settings list and section rail may scroll.
+   The game is fitted, in both dimensions, into the space left by the toolbars.
+   Nothing here changes the exported 1280 × 720 game or its design settings. */
+body{height:100vh;height:100dvh;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+.topbar{height:auto;min-height:60px;padding:8px 18px;gap:12px;flex-wrap:wrap;align-content:center}
+.brand{min-width:0;flex:0 0 auto;font-size:27px;gap:9px;white-space:nowrap}.brand-icon{width:37px;height:39px;line-height:39px;font-size:26px}.brand-sub{font-size:7px;letter-spacing:1.55px}
+.history{padding-left:10px;gap:2px;flex-shrink:0}.history button{padding:3px 6px;font-size:23px}
+.save-status{min-width:0;max-width:180px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top-actions{width:auto;min-width:0;flex:0 1 auto;flex-wrap:wrap;justify-content:flex-end;gap:6px;margin-left:auto}
+.top-actions button{flex:0 0 auto;font-size:11px;padding:9px 10px}.top-actions #help{width:30px;padding:8px 0;border-radius:50%;text-align:center}
+.workspace{height:auto;min-height:0;min-width:0;margin:6px 12px 0;grid-template-rows:minmax(0,1fr)}
+.rail{min-height:0;overflow-y:auto;scrollbar-width:thin;padding:8px 5px;gap:4px}.rail button{flex-shrink:0;padding:9px 1px;gap:5px}
+.settings{min-height:0;max-height:none;min-width:0;overscroll-behavior:contain}.panel-heading{padding:16px 18px 10px}
+.preview-area{min-height:0;min-width:0;overflow:hidden}.preview-toolbar{height:auto;min-height:44px;flex:0 0 auto;padding:5px 12px;gap:8px}.mode-toggle button{padding:7px 10px}.preview-toolbar select{padding:6px 9px}
+.screen-tabs{flex:0 0 auto;padding:5px 12px;gap:4px}.screen-tabs button{padding:6px 10px}
+.preview-scroll{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:5px;flex:1;min-width:0;min-height:0;overflow:hidden;padding:0 12px 8px}
+.preview-stage{display:grid;place-items:start center;min-height:0;min-width:0;overflow:hidden;container-type:size}
+.preview-frame{--preview-ratio:16 / 9;width:min(100%,calc(100cqh * 16 / 9));height:auto;aspect-ratio:var(--preview-ratio);max-width:none;min-width:0;min-height:0;overflow:hidden;margin:0;transition:none;box-shadow:none;border-radius:12px}
+.preview-frame.tablet{--preview-ratio:4 / 3;width:min(100%,768px,calc(100cqh * 4 / 3));max-width:none}
+.preview-frame.phone{--preview-ratio:9 / 16;width:min(100%,390px,calc(100cqh * 9 / 16));max-width:none}
+.preview-frame .game-viewport,.preview-frame.tablet .game-viewport,.preview-frame.phone .game-viewport{width:100%;height:100%;aspect-ratio:auto}
+.preview-caption{margin-top:0;min-width:0;gap:8px;line-height:1.4}
+.editor-footer{padding:5px 16px;min-height:22px;gap:10px;line-height:1.4}
+@media(max-width:1100px){.topbar{gap:8px;padding:6px 10px}.brand{min-width:0}.history{padding-left:6px}.top-actions button{padding:8px 7px;font-size:10px}.top-actions{gap:4px}.save-status{display:none}.workspace{margin:5px 8px 0}.preview-scroll{padding:0 8px 5px}}
+@media(max-width:780px){.topbar{min-height:0;padding:5px 8px;gap:4px 8px}.brand{flex:1}.history{border:0}.top-actions{margin-left:0;width:100%;justify-content:flex-start}.top-actions button{flex:0 1 auto;font-size:10px;padding:6px 7px}.workspace{grid-template-columns:58px minmax(0,1fr);grid-template-rows:minmax(0,.9fr) minmax(0,1.1fr);height:auto;min-height:0;margin:4px 5px 0}.rail{grid-row:1;padding:3px;gap:2px}.settings{grid-column:2;grid-row:1;max-height:none}.preview-area{grid-column:1/-1;grid-row:2;min-height:0}.preview-toolbar{min-height:34px;padding:2px 6px;gap:5px}.mode-toggle button{padding:5px 7px}.screen-tabs{padding:2px 6px;gap:2px}.screen-tabs button{padding:5px 6px}.preview-scroll{padding:0 5px 4px;gap:2px}.preview-caption{font-size:8px}.editor-footer{padding:4px 8px;min-height:16px}.editor-footer>span:last-child{display:block;white-space:nowrap}}
