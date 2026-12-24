@@ -2614,7 +2614,13 @@
     "hover": true,
     "correct": true,
     "wrong": false,
-    "win": true
+    "win": true,
+    "gameDialogue": true,
+    "gamePosition": {
+      "x": 0,
+      "y": 0,
+      "scale": 100
+    }
   },
   "screens": {
     "winTitle": "Блестящая победа!",
@@ -2622,6 +2628,10 @@
     "loseTitle": "Попробуем ещё раз?",
     "loseText": "Каждая попытка делает тебя сильнее.",
     "startButton": "Начать игру",
-    "again": "Играть снова"
+    "again": "Играть снова",
+    "winImage": "",
+    "loseImage": "",
+    "winImageSize": 240,
+    "loseImageSize": 240
   }
 }

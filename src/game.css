@@ -79,14 +79,24 @@
 
 /* Optional scene offsets are in stage pixels (percentage sliders), not viewport pixels.
    Individual transform properties leave the original fitting and hover animations intact. */
-.game.custom-layout .hero-companion{translate:var(--layout-hero-x) var(--layout-hero-y);scale:var(--layout-hero-scale);position:relative;z-index:5;overflow:visible}
+/* The character's game-only position never moves the speech panel or title/end screens.
+   Keep the portrait's grid slot so the ticket and answer layout do not change. */
+.game .board-layout.with-hero>.hero-companion{isolation:auto;overflow:visible}
+.game .board-layout.with-hero .hero-portrait{translate:var(--hero-game-x,0px) var(--hero-game-y,0px);scale:var(--hero-game-scale,1);position:relative;z-index:5;overflow:visible}
+.game.hero-position-custom:not(.editing) .board-layout .hero-portrait,.game.hero-position-custom:not(.editing) .board-layout .hero-portrait .hero{pointer-events:none}
 .game.custom-layout .loto-ticket{translate:var(--layout-tickets-x) var(--layout-tickets-y);scale:var(--layout-tickets-scale);position:relative}
 .game.custom-layout .answer-fit,.game.custom-layout .question-panel{overflow:visible}
 .game.custom-layout .answer-inputs,.game.custom-layout .barrel-rest{translate:var(--layout-barrels-x) var(--layout-barrels-y);scale:var(--layout-barrels-scale);position:relative;z-index:2}
 .game.custom-layout .start-play{translate:var(--layout-startButton-x) var(--layout-startButton-y);scale:var(--layout-startButton-scale);position:relative;z-index:3}
 .game.custom-layout .check,.game.custom-layout .complete-oral,.game.custom-layout .complete-audio{translate:var(--layout-checkButton-x) var(--layout-checkButton-y);scale:var(--layout-checkButton-scale);position:relative;z-index:4}
 .game.custom-layout .again,.game.custom-layout .end-screen .home{translate:var(--layout-endButton-x) var(--layout-endButton-y);scale:var(--layout-endButton-scale);position:relative;z-index:3}
-.game.custom-layout .task-peek{translate:var(--layout-question-x) var(--layout-question-y);scale:var(--layout-question-scale)}
+/* The task wording follows the visible ticket, not an independent old layout offset. */
+.task-peek{box-sizing:border-box;z-index:8;translate:none;scale:none;border-radius:var(--radius);box-shadow:none;overflow:hidden}
+.peek-fit{overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;min-width:0}
+.task-peek-content{width:auto;transform:none}
+.task-peek-content h3{white-space:pre-wrap}
+.task-peek-content .task-image{object-fit:contain;max-width:100%;height:auto}
+.game.custom-layout .board-layout>.answer-zone{position:relative;z-index:9}
 /* Math is rendered inside the same fixed answer slots. Scale only the label, not the hit target. */
 .game .answer-copy{display:block;width:100%;min-width:0;max-width:100%;text-align:center;line-height:1.2;overflow-wrap:anywhere;white-space:normal;transform-origin:center;flex:none}
 .game .answer-copy .katex-display{margin:0;overflow:visible}
@@ -103,3 +113,6 @@
 
 .game.answers-object .individual-object .answer-object-image:not(:last-child){height:58%;max-height:58%;flex:0 0 58%}
 .game.answers-object .individual-object .answer-object-label{height:39%;max-height:39%;min-height:0;width:100%;display:flex;justify-content:center;align-items:center;flex:0 0 39%;overflow:hidden}
+
+/* Independent, optional result artwork; one headline, one description, one set of stats. */
+.end-screen>.result-image{display:block;width:min(100%,520px);height:var(--result-image-size,240px);object-fit:contain;object-position:center bottom;margin:0 auto 12px;pointer-events:none}
